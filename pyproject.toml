@@ -1,0 +1,4 @@
+[project]
+name = "bxai-suite"
+version = "0.5.8"
+requires-python = ">=3.9"
